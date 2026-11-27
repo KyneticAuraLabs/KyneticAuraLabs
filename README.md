@@ -1,31 +1,31 @@
-<!-- FUTURISTIC HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:6a00ff&height=210&section=header&text=KyneticAuraLabs&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=NEXT-GEN%20SYSTEMS%20%E2%80%A2%20RESEARCH%20%E2%80%A2%20INNOVATION&descAlignY=62&descSize=15" width="100%" />
+  <img src="./assets/hero.svg" width="100%" alt="KyneticAuraLabs Hero HUD" />
 </div>
 
-<!-- ANIMATED TERMINAL TYPING -->
+<br/>
+
 <div align="center">
-  <a href="https://github.com/KyneticAuraLabs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=720&lines=SYS.INIT+%3E%3E+WELCOME+TO+KYNETIC+AURA+LABS;ARCHITECTING+SCALABLE+%26+INTELLIGENT+SYSTEMS;CONTINUOUS+RESEARCH+%E2%80%A2+OPEN+SOURCE+ENGINEERING;SYS.STATUS%3A+ACTIVE+%E2%80%A2+ACCESS%3A+AUTHORIZED" alt="Typing SVG" />
-  </a>
+  <img src="./assets/metrics.svg" width="100%" alt="System Metrics & Skill Telemetry" />
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KyneticAuraLabs&label=PROFILE+VIEWS&color=00d4ff&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/KyneticAuraLabs?label=FOLLOWERS&style=for-the-badge&color=6a00ff" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/KyneticAuraLabs?label=STARS&style=for-the-badge&color=00f2fe" alt="Stars" />
-</p>
+<br/>
 
----
+<div align="center">
+  <img src="./assets/ecosystem.svg" width="100%" alt="Core Modules & Flagship Ecosystem" />
+</div>
 
-### `>_ SYSTEM OVERVIEW`
+<br/>
 
-```yaml
-# ============================================================
-#   KYNETIC AURA LABS // CORE MANIFEST
-# ============================================================
-entity:        "KyneticAuraLabs"
-status:        "ACTIVE // CONTINUOUS BUILD MODE"
-focus:         ["Software Engineering", "Automation", "AI & Systems", "Open Source"]
-environment:   ["Linux", "Cloud Native", "Modern Web & CLI"]
-philosophy:    "Build with precision. Ship with purpose."
+<!-- LIVE GITHUB TELEMETRY -->
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=KyneticAuraLabs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=060a14&title_color=00f2fe&icon_color=a855f7&text_color=c9d1d9" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyneticAuraLabs&layout=compact&theme=tokyonight&hide_border=true&bg_color=060a14&title_color=00f2fe&text_color=c9d1d9" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=KyneticAuraLabs&theme=tokyonight&hide_border=true&background=060A14&ring=00F2FE&fire=A855F7&currStreakLabel=00F2FE" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KyneticAuraLabs&bg_color=060a14&color=00f2fe&line=a855f7&point=ffffff&area=true&hide_border=true" width="100%" />
+</div>
